@@ -30,7 +30,7 @@ Very easy-to-read icons for controlling OBS Studio. This icon pack includes all 
 
   [![Youtube](assets/social-icons/Youtube-square-36px.svg)](https://youtube.com/@alexeyfrolovplay)&nbsp;&nbsp;&nbsp;&nbsp;
 [![Twitch](assets/social-icons/Twitch-square-36px.svg)](https://twitch.tv/alexeyfrolovplay)&nbsp;&nbsp;&nbsp;&nbsp;
-[![VK](assets/social-icons/VK-36px.svg)](https://vk.com/frolovplay)&nbsp;&nbsp;&nbsp;&nbsp;
+[![VK](assets/social-icons/VK-36px.svg)](https://vk.ru/frolovplay)&nbsp;&nbsp;&nbsp;&nbsp;
 [![VK Video Live](assets/social-icons/VK-Video-Live-36px.svg)](https://live.vkvideo.ru/frolovplay)&nbsp;&nbsp;&nbsp;&nbsp;<!--
 [![GoodGame](assets/social-icons/GoodGame-square-36px.svg)](https://goodgame.ru/alexeyfrolov)&nbsp;&nbsp;&nbsp;&nbsp;
 [![Платформа](assets/social-icons/PLvideo-36px.svg)](https://plvideo.ru/@frolovplay)&nbsp;&nbsp;&nbsp;&nbsp;
