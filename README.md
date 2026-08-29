@@ -2,11 +2,10 @@
 
 My name is Alexey, I'm photographer, designer, gamer, streamer and longboard rider.
 
-# My Stuff
+# My Projects
 
-<a target="_blank" href="https://github.com/frolovlife/midnight-obs-theme"><img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/projects/midnight-obs-theme/social-preview_midnight-obs-theme.png"></a><a target="_blank" href="https://github.com/frolovlife/gamepadviewer-skins"><img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png"></a><a target="_blank" href="https://github.com/frolovlife/midnight-obs-theme"><img align="left" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/frolovlife/midnight-obs-theme?style=for-the-badge&color=e0b54a"></a><a target="_blank" href="https://github.com/frolovlife/gamepadviewer-skins"><img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/frolovlife/gamepadviewer-skins?style=for-the-badge&color=e0b54a"></a>
-
-<!-- <img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/social-preview_streamdeck-obs-outlined.png"><img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/social-preview_streamdeck-obs-filled.png"> -->
+<a target="_blank" href="https://github.com/frolovlife/midnight-obs-theme"><img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/projects/midnight-obs-theme/social-preview_midnight-obs-theme.png"></a><a target="_blank" href="https://github.com/frolovlife/gamepadviewer-skins"><img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png"></a>
+<!-- <img width="50%" src="https://github.com/frolovlife/frolovlife/blob/main/assets/social-preview_streamdeck-obs-comfy.png"> -->
 
 <!--
 Very easy-to-read icons for controlling OBS Studio. This icon pack includes all the icons of the standard plugin for OBS Studio, as well as additional icons for various occasions. The icons are available in two colors (blue and red), which allows them to be used with the [Multi OBS Controller plugin](https://github.com/theca11/multi-obs-controller). Due to the large size and thick lines, the icons are very easy-to-read. All these icons are handcrafted and are combined with the [Midnight theme](https://github.com/frolovlife/midnight-obs-theme) for OBS Studio.
