@@ -1,0 +1,17 @@
+<svg class="lang-flag" width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<g id="a" transform="scale(.25)">
+			<path fill="#f4f4f5" d="M0 0c-6.5-4.2-7.2-13.5 1.8-17.5-2.3 3.7-.3 7 2.4 8C2.5-6.2 1.8-2.8 0 0"/>
+			<path fill="none" stroke="#dc2626" stroke-linecap="round" stroke-width=".7" d="M.3-2.2c-1.9-3.4-1.8-7.6.2-10.4"/>
+			<circle fill="#dc2626" id="path6" cx="-1.2" cy="-7.9" r="1.7" />
+		</g>
+	</defs>
+	<path fill="#dc2626" d="M0 0h16v12H0z"/>
+	<g transform="translate(8 6)">
+		<use href="#a"/>
+		<use href="#a" transform="rotate(72)"/>
+		<use href="#a" transform="rotate(144)"/>
+		<use href="#a" transform="rotate(216)"/>
+		<use href="#a" transform="rotate(288)"/>
+	</g>
+</svg>

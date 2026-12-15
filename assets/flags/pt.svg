@@ -1,0 +1,6 @@
+<svg class="lang-flag" width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+	<path fill="#15803d" d="M0 12h6.2l.3-1V1l-.3-1H0z"/>
+	<path fill="#dc2626" d="M6.2 0H16v12H6.2z"/>
+	<circle cx="6.2" cy="6" r="2.4" fill="none" stroke="#facc15" stroke-width="0.8"/>
+	<path d="M5.1 4.8h2.2v1.6c0 .7-1.1 1.2-1.1 1.2s-1.1-.5-1.1-1.2V4.8z" fill="#f4f4f5"/>
+</svg>
